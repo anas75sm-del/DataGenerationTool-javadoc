@@ -1,0 +1,12 @@
+module:DataGenerationTool
+com.ai.data_generation.client.gemini
+com.ai.data_generation.client.gemini.geminiPayload
+com.ai.data_generation.client.platformai
+com.ai.data_generation.client.platformai.platformaipayload
+com.ai.data_generation.core
+com.ai.data_generation.enums
+com.ai.data_generation.exceptions
+com.ai.data_generation.logger
+com.ai.data_generation.model
+com.ai.data_generation.module
+com.ai.data_generation.parser
